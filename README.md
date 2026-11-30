@@ -1,3 +1,7 @@
+> **Moved.** The blog, articles and project hub now live at <https://biggyatkumarpandey.com.np/blog/>.
+> blog.biggyatkumarpandey.com.np redirects there. This repo no longer has a custom domain; the
+> portfolio site fetches the live demos from biggyatz.github.io.
+
 # blog.biggyatkumarpandey.com.np: project hub
 
 **Live:** <https://blog.biggyatkumarpandey.com.np/>
