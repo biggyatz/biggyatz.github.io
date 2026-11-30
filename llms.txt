@@ -1,31 +1,3 @@
-# Live AI projects by Biggyat Kumar Pandey
+# Biggyat Kumar Pandey
 
-> Free projects by Biggyat Kumar Pandey, an AI Solutions Architect and FinTech researcher in Kathmandu, Nepal. Each one runs in the browser with no sign-up; the AI models run on the visitor's device. Profile and experience: https://biggyatkumarpandey.com.np/
-
-## Services (accepting consulting engagements, Nepal and remote)
-
-- AI automation for finance teams: automated reports, bank and ledger reconciliations, extracting data from PDFs and invoices, Excel-to-Python pipelines, built around existing accounting systems.
-- Dashboards and data apps: management dashboards, pricing and valuation tools, explainable ML models.
-- AI training workshops: hands-on AI and Python training for finance and accounting teams (200+ professionals trained with ACCA Nepal), in Kathmandu or online.
-- Every project is quoted after a free assessment. Enquire: https://blog.biggyatkumarpandey.com.np/#consulting or hello@biggyatkumarpandey.com.np
-
-## Projects
-
-- [TaskNTrade](https://taskntrade.com/): website for a creator-led UGC marketing platform in Lalitpur, built for the author's current organisation.
-- [Nepal Property Price Estimator](https://blog.biggyatkumarpandey.com.np/nepal-property-price-estimator/): estimates the asking price of a house or land in Nepal from 1,900+ real listings across 111 localities; works in ropani-aana-paisa-dam and bigha-kattha-dhur.
-- [Nepal Used Car Value Estimator](https://blog.biggyatkumarpandey.com.np/nepal-used-car-value-estimator/web/): values a used car from real Hamrobazar listings across 68 models (7.7% median error), compares it with showroom prices and shows depreciation.
-- [MediQNet](https://blog.biggyatkumarpandey.com.np/MediQNet-VQA-system/): answers questions about radiology images (modality, plane, organ, abnormality); 60.2% on the ImageCLEF VQA-Med 2019 test set.
-- [Premier League 2020/21 in Numbers](https://blog.biggyatkumarpandey.com.np/EPL-2020-2021-analysis/): interactive dashboard of 488 players with 13 leaderboards.
-- [Student Performance Insights](https://blog.biggyatkumarpandey.com.np/student-performance-insights/): explainable maths-score prediction (R² 0.88 on unseen students).
-- [Farmkart](https://blog.biggyatkumarpandey.com.np/farmkart/): online store for farmers with a seasonal sowing guide (VIT team project).
-
-## Articles
-
-- [The 6H framework: making hydropower investments bankable](https://blog.biggyatkumarpandey.com.np/articles/6h-hydropower-investment-framework/): A due-diligence framework that adds Hazards and Hydro-Policy to hydropower's classic 4H test, applied to Nepal, Bhutan and Norway.
-- [What land in Kathmandu costs per aana: asking prices from 1,923 listings](https://blog.biggyatkumarpandey.com.np/articles/kathmandu-land-price-per-aana/): Median asking prices per aana for land and houses across 11 districts and 111 localities, and what road access and storeys add.
-- [How fast used cars lose value in Nepal](https://blog.biggyatkumarpandey.com.np/articles/used-car-depreciation-nepal/): What 422 listings compared with 2026 showroom prices say about depreciation by age and brand, and how EVs compare.
-- [What I learned training 200+ finance professionals to use AI](https://blog.biggyatkumarpandey.com.np/articles/ai-for-finance-teams-nepal/): A practical approach for finance teams: automate around legacy systems, keep numbers traceable, keep humans signing off.
-
-## Source code
-
-https://github.com/biggyatz
+This site has moved to https://biggyatkumarpandey.com.np/blog/ (llms.txt: https://biggyatkumarpandey.com.np/llms.txt).
